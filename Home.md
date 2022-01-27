@@ -1,0 +1,1 @@
+A wiki pode ser acessada em: [2021.2_G1_chapa_quente](https://unbarqdsw2021-2.github.io/2021.2_G1_chapa_quente/).
